@@ -1,0 +1,4 @@
+flask
+requests
+SpeechRecognition
+gTTS
